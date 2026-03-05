@@ -35,12 +35,12 @@ public class System_hospitalier {
 
     private String analyserRequete(Requête requête) {
         
-        return "requête analysée";
+        return "Cette méthode analyse les symptômes listés dans la requête du patient pour déterminer la priorité de prise en charge.";
     }
 
     private String comparerDonnes() {
         
-        return "Cluster trouvé";
+        return "Cette méthode compare les données actuelles avec les dossiers médicaux existants pour vérifier les antécédents du patient.";
     }
 
 }
